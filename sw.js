@@ -1,5 +1,5 @@
 // Guarda el curso cifrado para usarlo sin internet. Sin la contraseña no se puede leer.
-const CACHE = 'estadistica-c-d113b8988cfc';
+const CACHE = 'estadistica-c-f9fd3debb1b6';
 const BASE = ['./', './index.html', './manifest.json', './icon.svg'];
 const RESTO = ["./d-00.js","./d-01.js","./d-02.js","./d-03.js","./d-04.js","./d-05.js","./d-06.js","./d-07.js","./d-08.js","./d-09.js","./d-10.js","./d-11.js","./d-12.js","./d-13.js","./d-14.js","./d-15.js","./d-16.js","./d-17.js","./d-18.js","./d-19.js","./d-20.js","./d-21.js","./d-22.js","./d-23.js","./d-24.js"];
 const pon = (c, L) => c.addAll(L.map(f => new Request(f, { cache: 'reload' })));
